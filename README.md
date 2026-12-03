@@ -27,7 +27,7 @@ The solver combines three classic techniques, implemented from scratch:
    unknown cells, filled first. Puzzles are handled smallest-first so the
    easy tiers are banked before the 60–70 grids eat the budget, and each
    puzzle has a work budget by size (small 20,000, medium 100,000, large
-   200,000 line solves). A puzzle that is not solved within its budget still
+   120,000 line solves). A puzzle that is not solved within its budget still
    gets a well-formed answer file, so every instance is answered.
 
 ## Practice results (kit practice set, local `grade-local --driver process`)
